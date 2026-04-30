@@ -1,0 +1,205 @@
+$bg: #f4efe7;
+$bg-strong: #dfe9ef;
+$surface: rgba(255, 255, 255, 0.76);
+$text: #17212b;
+$accent: #255f85;
+$accent-strong: #1f4f6d;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: $text;
+  background:
+    radial-gradient(circle at top left, #ffffff 0, #f7f1e8 30%, $bg 58%, $bg-strong 100%);
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: grid;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.countries-panel,
+.site-footer {
+  width: min(100%, 1100px);
+  margin-inline: auto;
+}
+
+.countries-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.countries-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(23, 33, 43, 0.08);
+}
+
+.countries-count {
+  margin: 0;
+  color: rgba(23, 33, 43, 0.72);
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.country-card {
+  border: 0;
+  border-radius: 22px;
+  padding: 1.25rem;
+  text-align: left;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 10px 30px rgba(23, 33, 43, 0.09);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.country-card:hover,
+.country-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 38px rgba(23, 33, 43, 0.14);
+}
+
+.country-flag {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.country-name {
+  margin: 0.8rem 0 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.country-meta {
+  margin-top: 0.65rem;
+  font-size: 0.95rem;
+  color: rgba(23, 33, 43, 0.7);
+}
+
+.search-input {
+  min-width: min(100%, 280px);
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(23, 33, 43, 0.12);
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+}
+
+.search-input:focus {
+  outline: 2px solid rgba(37, 95, 133, 0.25);
+  border-color: $accent;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 31, 0.42);
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.modal-card {
+  width: min(100%, 640px);
+  background: #fff;
+  border-radius: 28px;
+  padding: 1.5rem;
+  box-shadow: 0 30px 90px rgba(15, 23, 31, 0.22);
+}
+
+.modal-top {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.modal-heading {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.modal-title {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.modal-flag {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.detail-list {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.detail-row {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem;
+  border-radius: 18px;
+  background: #f7f9fb;
+}
+
+.detail-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $accent-strong;
+}
+
+.site-footer {
+  padding: 1.2rem 0 0.5rem;
+  color: rgba(23, 33, 43, 0.74);
+}
+
+.site-footer a {
+  color: $accent-strong;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    padding: 1rem;
+  }
+
+  .modal-card {
+    padding: 1.25rem;
+    border-radius: 22px;
+  }
+
+  .countries-toolbar {
+    align-items: stretch;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}
