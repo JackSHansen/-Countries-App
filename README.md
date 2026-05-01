@@ -17,3 +17,11 @@ Hvis i når at opfylde kravene er her et par bonus mål
 
 Jeres app skal have en søger der kan filtrere dataen ved at søge efter et land
 Jeres app skal kunne vise en anden side, hvor alle kontinenter er vist. Når man klikker på et kontinent skal en ny side åbne, der viser alle lande for det kontinet. På den måde kan man sortere lande efter kontinent
+
+
+
+
+
+
+
+### husk fremadrettet at have taget forklaringen på de mere indviklede kode stumper med efter at de bliver genbrugt fra tidligere projecter
