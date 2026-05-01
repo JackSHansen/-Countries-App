@@ -1,5 +1,4 @@
 import { graphClient } from '@/utils/graphClient';
-
 import { myFirstQuery } from './myFirstQuery';
 import type { Country } from './countries.types';
 

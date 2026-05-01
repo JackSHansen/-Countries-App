@@ -3,7 +3,7 @@ import { GraphQLClient } from 'graphql-request';
 const endpoint = process.env.NEXT_PUBLIC_GRAPH_ENDPOINT;
 
 if (!endpoint) {
-	throw new Error('Missing NEXT_PUBLIC_GRAPH_ENDPOINT in .env.local');
+	throw new Error('Missing NEXT_PUBLIC_GRAPH_ENDPOINT in .env');
 }
 
 export const graphClient = new GraphQLClient(endpoint);

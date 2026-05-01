@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from 'react';
-
 import type { Country } from '../../countries.types';
 import { CountryCard } from '../country-card/CountryCard';
 import { CountryModal } from '../country-modal/CountryModal';
